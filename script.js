@@ -1,5 +1,30 @@
 'use strict';
 
+// theme toggle functionality
+const themeToggle = document.querySelector("[data-theme-toggle]");
+const savedTheme = localStorage.getItem("portfolioTheme");
+document.body.dataset.theme = savedTheme === "light" ? "light" : "dark";
+
+const updateThemeToggle = function () {
+  const isLightTheme = document.body.dataset.theme === "light";
+  const icon = themeToggle.querySelector("ion-icon");
+  const action = isLightTheme ? "dark" : "light";
+
+  icon.setAttribute("name", isLightTheme ? "moon-outline" : "sunny-outline");
+  themeToggle.setAttribute("aria-label", `Switch to ${action} mode`);
+  themeToggle.setAttribute("title", `Switch to ${action} mode`);
+  themeToggle.setAttribute("aria-pressed", String(isLightTheme));
+}
+
+updateThemeToggle();
+
+themeToggle.addEventListener("click", function () {
+  const nextTheme = document.body.dataset.theme === "light" ? "dark" : "light";
+  document.body.dataset.theme = nextTheme;
+  localStorage.setItem("portfolioTheme", nextTheme);
+  updateThemeToggle();
+});
+
 // element toggle function
 const elementToggleFunc = function (elem) { elem.classList.toggle("active"); }
 

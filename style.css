@@ -2001,3 +2001,73 @@ textarea.form-input::-webkit-resizer { display: none; }
   .timeline-text { max-width: 700px; }
 
 }
+
+
+
+/*-----------------------------------*\
+  #LIGHT THEME
+\*-----------------------------------*/
+
+body[data-theme="light"] {
+  --bg-gradient-onyx: linear-gradient(to bottom right, hsl(0, 0%, 100%) 3%, hsl(220, 20%, 95%) 97%);
+  --bg-gradient-jet: linear-gradient(to bottom right, hsla(220, 20%, 40%, 0.06) 0%, hsla(220, 20%, 40%, 0) 100%), hsl(0, 0%, 100%);
+  --bg-gradient-yellow-1: linear-gradient(to bottom right, hsl(42, 100%, 88%) 0%, hsla(36, 100%, 89%, 0) 50%);
+  --bg-gradient-yellow-2: linear-gradient(135deg, hsla(42, 100%, 88%, 0.7) 0%, hsla(35, 100%, 90%, 0) 59.86%), hsl(0, 0%, 100%);
+  --border-gradient-onyx: linear-gradient(to bottom right, hsl(220, 16%, 84%) 0%, hsla(220, 16%, 84%, 0) 50%);
+  --text-gradient-yellow: linear-gradient(to right, hsl(38, 90%, 33%), hsl(31, 90%, 30%));
+
+  --jet: hsl(220, 16%, 85%);
+  --onyx: hsl(220, 20%, 93%);
+  --eerie-black-1: hsl(220, 20%, 97%);
+  --eerie-black-2: hsl(0, 0%, 100%);
+  --smoky-black: hsl(220, 20%, 96%);
+  --white-1: hsl(220, 20%, 16%);
+  --white-2: hsl(220, 20%, 16%);
+  --orange-yellow-crayola: hsl(38, 90%, 33%);
+  --vegas-gold: hsl(38, 55%, 38%);
+  --light-gray: hsl(220, 15%, 31%);
+  --light-gray-70: hsla(220, 15%, 31%, 0.7);
+
+  --shadow-1: 0 4px 18px hsla(220, 30%, 20%, 0.08);
+  --shadow-2: 0 12px 28px hsla(220, 30%, 20%, 0.08);
+  --shadow-3: 0 16px 36px hsla(220, 30%, 20%, 0.1);
+  --shadow-4: 0 20px 44px hsla(220, 30%, 20%, 0.08);
+  --shadow-5: 0 24px 60px hsla(220, 30%, 20%, 0.12);
+}
+
+body[data-theme="light"] .navbar {
+  background: hsla(220, 20%, 98%, 0.9);
+}
+
+body[data-theme="light"] .skill-category {
+  background: hsla(220, 20%, 20%, 0.025);
+  border-color: hsla(220, 20%, 20%, 0.1);
+}
+
+body[data-theme="light"] .skill-category h3 small {
+  color: var(--light-gray-70);
+}
+
+body[data-theme="light"] .skill-item {
+  background: hsla(220, 20%, 20%, 0.035);
+}
+
+body[data-theme="light"] .visitor-counter {
+  color: var(--white-2);
+  background: hsla(220, 20%, 20%, 0.04);
+  border-color: hsla(38, 90%, 33%, 0.25);
+}
+
+body[data-theme="light"] #visitor-count {
+  color: var(--orange-yellow-crayola);
+}
+
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.theme-toggle ion-icon {
+  font-size: 16px;
+}
